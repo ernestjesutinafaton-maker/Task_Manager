@@ -660,7 +660,7 @@ composer install
 
 ## 3. Configurer la base de données
 
-Dans `.env`, la connexion peut utiliser SQLite :
+Copier d'abord `.env.example` en `.env` (puis renseigner `APP_SECRET`). Dans `.env`, la connexion peut utiliser SQLite :
 
 ```env
 DATABASE_URL="sqlite:///%kernel.project_dir%/var/data_dev.db"
