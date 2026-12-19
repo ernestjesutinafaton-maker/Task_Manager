@@ -18,3 +18,10 @@
 /public/assets/
 /assets/vendor/
 ###< symfony/asset-mapper ###
+
+###> secrets locaux (ne jamais versionner) ###
+/.env
+/.env.dev
+/.env.test
+/vendor/
+###< secrets locaux ###
